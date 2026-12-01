@@ -99,7 +99,57 @@
       "max": 4.45,
       "effectiveDate": "2026-11-01",
       "source": "https://www.smbc.co.jp/gadget/loan_shinki/"
+    },
+    {
+      "observedAt": "2026-12-01T00:11:47.913Z",
+      "bank": "smbc",
+      "id": "smbc-variable",
+      "name": "Lãi suất thả nổi (vay mới)",
+      "min": 1.475,
+      "max": 1.775,
+      "effectiveDate": "2026-12-01",
+      "source": "https://www.smbc.co.jp/gadget/loan_shinki/"
+    },
+    {
+      "observedAt": "2026-12-01T00:11:47.913Z",
+      "bank": "smbc",
+      "id": "smbc-fixed10",
+      "name": "Lãi suất cố định 10 năm đầu",
+      "min": 4.05,
+      "max": 4.35,
+      "effectiveDate": "2026-12-01",
+      "source": "https://www.smbc.co.jp/gadget/loan_shinki/"
+    },
+    {
+      "observedAt": "2026-12-01T00:11:47.913Z",
+      "bank": "suruga",
+      "id": "suruga-preferred",
+      "name": "Gói ưu đãi theo giao dịch",
+      "min": 1.575,
+      "max": 4.575,
+      "effectiveDate": "2026-12-01",
+      "source": "https://www.surugabank.co.jp/suruga/pc/Rate?formNo=00204&startUp=suruga_lkinri"
+    },
+    {
+      "observedAt": "2026-12-01T00:11:47.913Z",
+      "bank": "suruga",
+      "id": "suruga-percent",
+      "name": "Phí xử lý theo tỷ lệ",
+      "min": 2.225,
+      "max": 5.125,
+      "effectiveDate": "2026-12-01",
+      "source": "https://www.surugabank.co.jp/suruga/pc/Rate?formNo=00204&startUp=suruga_lkinri"
+    },
+    {
+      "observedAt": "2026-12-01T00:11:47.913Z",
+      "bank": "suruga",
+      "id": "suruga-flat",
+      "name": "Phí xử lý cố định",
+      "min": 2.375,
+      "max": 5.275,
+      "effectiveDate": "2026-12-01",
+      "source": "https://www.surugabank.co.jp/suruga/pc/Rate?formNo=00204&startUp=suruga_lkinri"
     }
   ],
-  "updatedAt": "2026-11-30T04:23:39.676Z"
+  "updatedAt": "2026-12-01T00:11:47.913Z"
 }
