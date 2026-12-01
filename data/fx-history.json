@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "base": "JPY",
   "historicalStart": "2026-08-16",
-  "updatedAt": "2026-11-30T22:59:49.401Z",
+  "updatedAt": "2026-12-01T18:21:16.466Z",
   "source": "Frankfurter",
   "daily": [
     {
@@ -710,9 +710,9 @@
     {
       "date": "2026-11-02",
       "rates": {
-        "EUR": 0.0056666,
-        "USD": 0.0063404,
-        "VND": 163.66
+        "EUR": 0.0056665,
+        "USD": 0.0063403,
+        "VND": 163.65
       },
       "kind": "daily-reference"
     },
@@ -720,62 +720,62 @@
       "date": "2026-11-03",
       "rates": {
         "EUR": 0.0056532,
-        "USD": 0.0063258,
-        "VND": 163.2
+        "USD": 0.0063257,
+        "VND": 163.18
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-04",
       "rates": {
-        "EUR": 0.0056271,
+        "EUR": 0.0056269,
         "USD": 0.0063171,
-        "VND": 162.84
+        "VND": 162.83
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-05",
       "rates": {
-        "EUR": 0.0056164,
-        "USD": 0.006318,
-        "VND": 162.69
+        "EUR": 0.0056163,
+        "USD": 0.0063179,
+        "VND": 162.67
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-06",
       "rates": {
-        "EUR": 0.0056388,
-        "USD": 0.0063215,
-        "VND": 162.53
+        "EUR": 0.0056391,
+        "USD": 0.0063216,
+        "VND": 162.49
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-07",
       "rates": {
-        "EUR": 0.0056419,
-        "USD": 0.0063214,
-        "VND": 162.43
+        "EUR": 0.0056421,
+        "USD": 0.0063215,
+        "VND": 162.4
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-08",
       "rates": {
-        "EUR": 0.0056449,
-        "USD": 0.0063205,
-        "VND": 162.4
+        "EUR": 0.0056451,
+        "USD": 0.0063206,
+        "VND": 162.37
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-09",
       "rates": {
-        "EUR": 0.0056505,
-        "USD": 0.006321,
-        "VND": 162.17
+        "EUR": 0.0056507,
+        "USD": 0.0063211,
+        "VND": 162.13
       },
       "kind": "daily-reference"
     },
@@ -783,61 +783,61 @@
       "date": "2026-11-10",
       "rates": {
         "EUR": 0.0056381,
-        "USD": 0.006321,
-        "VND": 162.03
+        "USD": 0.0063211,
+        "VND": 162.02
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-11",
       "rates": {
-        "EUR": 0.0056324,
-        "USD": 0.0062944,
-        "VND": 161.58
+        "EUR": 0.0056325,
+        "USD": 0.0062943,
+        "VND": 161.57
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-12",
       "rates": {
-        "EUR": 0.0056426,
-        "USD": 0.0062643,
-        "VND": 161.29
+        "EUR": 0.0056427,
+        "USD": 0.0062642,
+        "VND": 161.27
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-13",
       "rates": {
-        "EUR": 0.0056456,
+        "EUR": 0.0056457,
         "USD": 0.0062533,
-        "VND": 161.04
+        "VND": 161.02
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-14",
       "rates": {
-        "EUR": 0.0056466,
+        "EUR": 0.0056467,
         "USD": 0.006252,
-        "VND": 160.97
+        "VND": 160.95
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-15",
       "rates": {
-        "EUR": 0.0056484,
+        "EUR": 0.0056485,
         "USD": 0.0062519,
-        "VND": 160.94
+        "VND": 160.93
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-16",
       "rates": {
-        "EUR": 0.0056727,
-        "USD": 0.0062592,
+        "EUR": 0.0056729,
+        "USD": 0.0062593,
         "VND": 161.33
       },
       "kind": "daily-reference"
@@ -847,16 +847,16 @@
       "rates": {
         "EUR": 0.0056987,
         "USD": 0.0062717,
-        "VND": 161.77
+        "VND": 161.75
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-18",
       "rates": {
-        "EUR": 0.0057068,
+        "EUR": 0.0057069,
         "USD": 0.0062733,
-        "VND": 161.56
+        "VND": 161.55
       },
       "kind": "daily-reference"
     },
@@ -865,25 +865,25 @@
       "rates": {
         "EUR": 0.0056997,
         "USD": 0.0062619,
-        "VND": 161.38
+        "VND": 161.37
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-20",
       "rates": {
-        "EUR": 0.0057107,
-        "USD": 0.0062745,
-        "VND": 161.96
+        "EUR": 0.0057108,
+        "USD": 0.0062746,
+        "VND": 161.95
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-21",
       "rates": {
-        "EUR": 0.0057148,
-        "USD": 0.0062782,
-        "VND": 162.08
+        "EUR": 0.0057149,
+        "USD": 0.0062783,
+        "VND": 162.07
       },
       "kind": "daily-reference"
     },
@@ -892,43 +892,43 @@
       "rates": {
         "EUR": 0.0057184,
         "USD": 0.0062817,
-        "VND": 162.15
+        "VND": 162.14
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-23",
       "rates": {
-        "EUR": 0.0057263,
-        "USD": 0.0062866,
-        "VND": 162.4
+        "EUR": 0.0057265,
+        "USD": 0.0062865,
+        "VND": 162.39
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-24",
       "rates": {
-        "EUR": 0.0057364,
-        "USD": 0.006281,
-        "VND": 162.23
+        "EUR": 0.0057373,
+        "USD": 0.0062808,
+        "VND": 162.21
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-25",
       "rates": {
-        "EUR": 0.0057306,
+        "EUR": 0.0057313,
         "USD": 0.0062762,
-        "VND": 162.15
+        "VND": 162.13
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-26",
       "rates": {
-        "EUR": 0.0057236,
+        "EUR": 0.0057241,
         "USD": 0.0062776,
-        "VND": 162.27
+        "VND": 162.26
       },
       "kind": "daily-reference"
     },
@@ -936,17 +936,17 @@
       "date": "2026-11-27",
       "rates": {
         "EUR": 0.0057193,
-        "USD": 0.0062725,
-        "VND": 162.16
+        "USD": 0.0062724,
+        "VND": 162.15
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-28",
       "rates": {
-        "EUR": 0.0057186,
-        "USD": 0.0062714,
-        "VND": 162.16
+        "EUR": 0.0057185,
+        "USD": 0.0062713,
+        "VND": 162.14
       },
       "kind": "daily-reference"
     },
@@ -954,17 +954,26 @@
       "date": "2026-11-29",
       "rates": {
         "EUR": 0.0057185,
-        "USD": 0.0062704,
-        "VND": 162.16
+        "USD": 0.0062701,
+        "VND": 162.13
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-11-30",
       "rates": {
-        "EUR": 0.0057279,
-        "USD": 0.0062651,
-        "VND": 162.13
+        "EUR": 0.0057324,
+        "USD": 0.0062647,
+        "VND": 162.1
+      },
+      "kind": "daily-reference"
+    },
+    {
+      "date": "2026-12-01",
+      "rates": {
+        "EUR": 0.0057381,
+        "USD": 0.0062588,
+        "VND": 162.02
       },
       "kind": "daily-reference"
     }
@@ -2515,6 +2524,23 @@
         "EUR": "2026-11-30",
         "USD": "2026-11-30",
         "VND": "2026-11-30"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "slot": "11:00",
+      "observedAt": "2026-12-01T18:21:16.466Z",
+      "source": "Frankfurter",
+      "status": "ok",
+      "rates": {
+        "EUR": 0.0057381,
+        "USD": 0.0062588,
+        "VND": 162.02
+      },
+      "sourceDates": {
+        "EUR": "2026-12-01",
+        "USD": "2026-12-01",
+        "VND": "2026-12-01"
       }
     }
   ]
