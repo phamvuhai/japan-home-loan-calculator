@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "base": "JPY",
   "historicalStart": "2026-08-16",
-  "updatedAt": "2026-12-03T12:10:03.853Z",
+  "updatedAt": "2026-12-04T02:42:36.544Z",
   "source": "Frankfurter",
   "daily": [
     {
@@ -980,18 +980,27 @@
     {
       "date": "2026-12-02",
       "rates": {
-        "EUR": 0.0057204,
-        "USD": 0.0062269,
-        "VND": 162.04
+        "EUR": 0.0057195,
+        "USD": 0.0062249,
+        "VND": 162.07
       },
       "kind": "daily-reference"
     },
     {
       "date": "2026-12-03",
       "rates": {
-        "EUR": 0.00572,
-        "USD": 0.0062165,
-        "VND": 162.39
+        "EUR": 0.0057316,
+        "USD": 0.0062182,
+        "VND": 162.63
+      },
+      "kind": "daily-reference"
+    },
+    {
+      "date": "2026-12-04",
+      "rates": {
+        "EUR": 0.0057325,
+        "USD": 0.0062178,
+        "VND": 162.73
       },
       "kind": "daily-reference"
     }
@@ -2610,6 +2619,23 @@
         "EUR": "2026-12-03",
         "USD": "2026-12-03",
         "VND": "2026-12-03"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "slot": "11:00",
+      "observedAt": "2026-12-04T02:42:36.544Z",
+      "source": "Frankfurter",
+      "status": "ok",
+      "rates": {
+        "EUR": 0.0057325,
+        "USD": 0.0062178,
+        "VND": 162.73
+      },
+      "sourceDates": {
+        "EUR": "2026-12-04",
+        "USD": "2026-12-04",
+        "VND": "2026-12-04"
       }
     }
   ]
