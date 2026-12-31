@@ -1549,6 +1549,16 @@
         "suruga": "ok"
       },
       "errors": []
+    },
+    {
+      "slot": "2027-01-01@20:30",
+      "checkedAt": "2026-12-31T18:54:48.396Z",
+      "status": "ok",
+      "bankResults": {
+        "smbc": "ok",
+        "suruga": "ok"
+      },
+      "errors": []
     }
   ]
 }
